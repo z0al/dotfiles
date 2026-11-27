@@ -121,12 +121,12 @@ in
         }
 
         {
-          "if".app-name-regex-substring = "obsidian|slack|chatgpt|claude";
+          "if".app-name-regex-substring = "obsidian|slack|notion";
           run = [ "move-node-to-workspace 3" ];
         }
 
         {
-          "if".app-name-regex-substring = "spotify";
+          "if".app-name-regex-substring = "spotify|claude|chatgpt";
           run = [ "move-node-to-workspace 4" ];
         }
 
