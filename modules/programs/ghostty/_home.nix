@@ -35,17 +35,6 @@ in
       drag-handle = "never";
       macos-option-as-alt = true;
       auto-update = "off";
-
-      keybind = [
-        "clear"
-        "ctrl+shift+c=copy_to_clipboard"
-        "performable:ctrl+c=copy_to_clipboard"
-        "ctrl+shift+v=paste_from_clipboard"
-        "ctrl+shift+n=new_window"
-        "ctrl+q=quit"
-        "ctrl+shift+r=reload_config"
-        "ctrl+shift+f=start_search"
-      ];
     };
   };
 }
