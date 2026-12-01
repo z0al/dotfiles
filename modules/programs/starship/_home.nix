@@ -68,6 +68,8 @@
       };
     };
 
+    home.sessionVariables.STARSHIP_LOG = "error";
+
     programs.fish.interactiveShellInit = ''
       # Transient prompt
       function starship_transient_prompt_func
