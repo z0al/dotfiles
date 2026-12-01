@@ -2,8 +2,10 @@
   home.username = "ahmedtajelsir";
 
   profiles = {
+    kubernetes.enable = true;
     node.enable = true;
     python.enable = true;
+    terraform.enable = true;
   };
 
   programs = {
