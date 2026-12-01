@@ -15,7 +15,6 @@ in
       oxfmt.enable = lib.mkDefault true;
 
       vscode.enableOxcIntegration = lib.mkDefault true;
-      cursor.enableOxcIntegration = lib.mkDefault true;
     };
   };
 }

@@ -116,7 +116,7 @@ in
 
         {
           "if".app-name-regex-substring =
-            "code|cursor|zed|ghostty|terminal";
+            "code|zed|ghostty|terminal";
           run = [ "move-node-to-workspace 2" ];
         }
 

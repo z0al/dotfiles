@@ -15,7 +15,6 @@ in
       ruff.enable = lib.mkDefault true;
 
       vscode.enableRuffIntegration = lib.mkDefault true;
-      cursor.enableRuffIntegration = lib.mkDefault true;
     };
   };
 }

@@ -15,7 +15,6 @@ in
       rustup.enable = lib.mkDefault true;
 
       vscode.enableRustIntegration = lib.mkDefault true;
-      cursor.enableRustIntegration = lib.mkDefault true;
     };
   };
 }

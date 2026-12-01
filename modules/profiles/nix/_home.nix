@@ -16,7 +16,6 @@ in
       nixfmt.enable = lib.mkDefault true;
 
       vscode.enableNixIntegration = lib.mkDefault true;
-      cursor.enableNixIntegration = lib.mkDefault true;
     };
   };
 }

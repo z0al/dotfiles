@@ -15,7 +15,6 @@ in
       prettier.enable = lib.mkDefault true;
 
       vscode.enablePrettierIntegration = lib.mkDefault true;
-      cursor.enablePrettierIntegration = lib.mkDefault true;
     };
   };
 }

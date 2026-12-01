@@ -15,7 +15,6 @@ in
       uv.enable = lib.mkDefault true;
 
       vscode.enablePythonIntegration = lib.mkDefault true;
-      cursor.enablePythonIntegration = lib.mkDefault true;
     };
   };
 }

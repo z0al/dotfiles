@@ -16,7 +16,6 @@ in
       pnpm.enable = lib.mkDefault true;
 
       vscode.enableNodeIntegration = lib.mkDefault true;
-      cursor.enableNodeIntegration = lib.mkDefault true;
     };
   };
 }
