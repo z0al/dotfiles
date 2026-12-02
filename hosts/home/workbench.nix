@@ -1,5 +1,19 @@
+{ config, ... }:
+
+let
+  user = config.programs.git.settings.user;
+in
+
 {
   home.username = "ahmedtajelsir";
+
+  # Prevent overriding our Git config with GIT_* vars
+  home.sessionVariables = {
+    GIT_AUTHOR_NAME = user.name;
+    GIT_AUTHOR_EMAIL = user.email;
+    GIT_COMMITTER_NAME = user.name;
+    GIT_COMMITTER_EMAIL = user.email;
+  };
 
   profiles = {
     kubernetes.enable = true;
