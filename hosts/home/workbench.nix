@@ -13,6 +13,9 @@ in
     GIT_AUTHOR_EMAIL = user.email;
     GIT_COMMITTER_NAME = user.name;
     GIT_COMMITTER_EMAIL = user.email;
+
+    # Reapply session variables because Coder resets PATH in nested shells
+    __HM_SESS_VARS_SOURCED = "";
   };
 
   profiles = {
