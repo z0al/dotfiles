@@ -15,6 +15,7 @@ in
 
 {
   imports = [
+    ./integrations/coder.nix
     ./integrations/nix.nix
     ./integrations/node.nix
     ./integrations/prettier.nix

@@ -6,6 +6,7 @@
 
   my.profiles = {
     claude.enable = true;
+    coder.enable = true;
     codex.enable = true;
     desktop.enable = true;
     github.enable = true;
@@ -13,7 +14,6 @@
 
   my.programs = {
     _1password.enable = true;
-    coder.enable = true;
     dbeaver.enable = true;
     vscode.enable = true;
   };
