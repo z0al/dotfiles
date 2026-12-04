@@ -7,6 +7,11 @@ in
 {
   home.username = "ahmedtajelsir";
 
+  home.sessionPath = [
+    "$HOME/.nix-profile/bin"
+    "/nix/var/nix/profiles/default/bin"
+  ];
+
   # Prevent overriding our Git config with GIT_* vars
   home.sessionVariables = {
     GIT_AUTHOR_NAME = user.name;
@@ -30,11 +35,4 @@ in
     claude-code.enable = true;
     codex.enable = true;
   };
-
-  programs.up.target = "workbench";
-
-  home.sessionPath = [
-    "$HOME/.nix-profile/bin"
-    "/nix/var/nix/profiles/default/bin"
-  ];
 }
