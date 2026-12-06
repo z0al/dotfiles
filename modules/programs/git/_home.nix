@@ -2,6 +2,7 @@ let
   aliases = {
     g = "git status";
     ga = "git add .";
+    gco = "git checkout";
     gcm = "git commit -m";
     gp = "git pull";
     gP = "git push";
