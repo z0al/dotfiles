@@ -76,7 +76,7 @@
             "Bash(source:*)"
             "Read"
             "Edit"
-            "Write(*)"
+            "Write"
             "WebSearch"
             "WebFetch(domain:github.com)"
             "WebFetch(domain:gist.github.com)"
