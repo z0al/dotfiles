@@ -7,6 +7,9 @@
     marketplaces.mattpocock = inputs.matt-skills;
 
     settings = {
+      model = "gpt-6-luna";
+      model_reasoning_effort = "high";
+
       features.plugins = true;
 
       plugins."mattpocock-skills@mattpocock".enabled = true;
