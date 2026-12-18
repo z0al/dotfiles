@@ -135,12 +135,6 @@ let
 
   otherExtensions = [
     {
-      name = "1Password";
-      id = "aeblfdkhhhdcdjpifhhbdiojplfjncoa";
-      pinned = true;
-    }
-
-    {
       name = "Harper";
       id = "lodbfhdipoipcjmlebjbgmmgekckhpfb";
     }
